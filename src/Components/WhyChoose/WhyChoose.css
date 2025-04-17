@@ -1,0 +1,37 @@
+.whychoose {
+    padding: 60px 100px;
+}
+
+.whychoose h2 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 50px;
+}
+
+.list_choose {
+    display: flex;
+    justify-content: center;
+    gap: 26px;
+}
+
+.list_choose .item_choose {
+    width: 23%;
+    background-color: #e8fae8;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    padding: 30px 20px;
+}
+
+.list_choose .item_choose h6 {
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+.list_choose .item_choose p {
+    font-size: 16px;
+    margin-bottom: 14px;
+}
+
+.list_choose .item_choose button {
+    background-color: transparent;
+    cursor: pointer;
+}
