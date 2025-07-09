@@ -1,17 +1,27 @@
-import React from "react";
+import React, { useEffect } from "react";
 // import { scroller } from "react-scroll";
 import UseheroBreakPoint from "./BreakPoint";
 import Shedule from "../Schedule/Schedule";
 import "./Banner.css";
+
 import { TbPhoneCall } from "react-icons/tb";
 import { LuArrowDownRight } from "react-icons/lu";
 
 import { assets } from "../../assets/Assets";
+import AOS from 'aos';
 
 const Banner = () => {
   const breakpoint = UseheroBreakPoint();
 
   const isMobile = breakpoint <= 470;
+
+    useEffect(() => {
+    AOS.init({
+      duration: 1000,
+      once: true, // animate only once
+    });
+  }, []);
+  
 
   return (
     <div className="hero">
@@ -20,17 +30,27 @@ const Banner = () => {
 
      
       
-      <div className="hero_cotent_box_1">
+      <div className="hero_cotent_box_1" data-aos="fade-down">
 
         <div className="startLogo">
-        <div className="startLogoImgWrap">
+
+        {/* <div className="startLogoImgWrap">
           <img src={assets.starLogo} alt="" />
+        </div> */}
+
+        <div className="startLogoImgWrap_">
+          <img  src={assets.primeLogo} alt="" />
         </div>
+
+        {/* <div className="startLogoImgWrap">
+          <img src={assets.nektonLOgo} alt="" />
+        </div> */}
+
         </div>
 
         <div className="logo_text">
           <h3>
-            Your Tally Solutions Partner!
+            Tally Certified Partner!
              {/* YOUR TALLY SOLUTION PARTNER ! */}
              </h3>
         </div>

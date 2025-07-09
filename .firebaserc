@@ -1,5 +1,15 @@
 {
   "projects": {
     "default": "nektonsolutions-7e9d3"
-  }
+  },
+  "targets": {
+    "nektonsolutions-7e9d3": {
+      "hosting": {
+        "nektonsolutions": [
+          "nektonsolutions-7e9d3"
+        ]
+      }
+    }
+  },
+  "etags": {}
 }

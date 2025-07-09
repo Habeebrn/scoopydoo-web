@@ -1,20 +1,24 @@
-import "./App.css";
-import Banner from "./Components/Banner/Banner";
-import CourseDetails from "./Components/CourseDetails/CourseDetails";
-import Footer from "./Components/Footer/Footer";
-import Header from "./Components/Header/Header";
-import WhyChoose from "./Components/WhyChoose/WhyChoose";
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import Homepage from './Components/Pages/Homepage';
+import "./App.css"
+import Customization from './Components/Pages/Customisation/Customization';
 
-function App() {
+
+const App = () => {
   return (
-    <>
-      {/* <Header /> */}
-      <Banner />
-      {/* <WhyChoose />
-      <CourseDetails /> */}
-      <Footer/>
-    </>
+    <div className="background-container">
+    <Router>
+      <Routes>
+
+        <Route path="/" element={<Homepage />} />
+        <Route path="/customization" element={<Customization />} />
+  
+      </Routes>
+    </Router>
+     </div>
   );
-}
+};
 
 export default App;
+
+

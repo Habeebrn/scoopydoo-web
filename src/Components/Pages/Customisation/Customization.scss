@@ -1,0 +1,629 @@
+
+
+$primary-bg: #12171ddc;
+$teal: #ffbf02;
+$text-light: #fbdca2;
+
+.customization {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* Ensures the container takes at least the full viewport height */
+  // background-image: url("../../assets/bagournDMain.jpeg");
+  background-size: cover; /* Ensures the image covers the entire container */
+  background-position: center; /* Centers the image */
+  background-repeat: no-repeat; /* Prevents tiling */
+  background-attachment: fixed; /* Fixes the background image while scrolling */
+  position: relative; /* Required for the pseudo-element overlay */
+
+  overflow-y: auto;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+
+
+
+
+
+  
+
+
+
+  .customization_banner {
+    position: relative;
+    padding: 80px;
+    height: 80vh;
+    background: url('../../../assets/images/customization.webp') no-repeat center center/cover;
+
+
+
+      
+    @media (max-width: 534px) {
+
+      padding: 50px;
+
+    }
+
+    @media (max-width: 459px) {
+
+      height: 55vh;
+
+    }
+
+
+    .customization-overlay {
+      position: absolute;
+      inset: 0;
+      background-color: rgba(25, 25, 26, 0.63);
+    }
+
+    .customization_content_div {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: start;
+      height: 100%;
+      padding: 2rem;
+      margin: 0 auto;
+      padding-bottom: 100px;
+
+
+      @media (max-width: 534px) {
+
+        justify-content: center;
+  
+      }
+
+      h2 {
+        font-size: 82px;
+        color: #fff;
+        margin-top: 200px;
+
+
+        @media (max-width: 731px) {
+
+          font-size: 67px;
+        }
+        
+        @media (max-width: 622px) {
+
+          font-size: 54px;
+        }
+
+        @media (max-width: 459px) {
+
+          font-size: 43px;
+          font-weight: 600;
+    
+        }
+
+
+
+
+
+      }
+    }
+  }
+
+  .vehicles-container {
+    padding: 4rem 2rem;
+    // background-color: #f5f7fa;
+    text-align: center;
+
+    .vehicles-title {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #1e293b;
+      margin-bottom: 3rem;
+    }
+
+    .vehicles-cards {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+
+      .vehicle-card {
+        position: relative;
+        width: 300px;
+        height: 400px;
+        border-radius: 1rem;
+        overflow: hidden;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s;
+        cursor: pointer;
+
+
+
+        &:hover {
+          // transform: translateY(-5px);
+
+          transform: translateY(-5px);
+          background-color: rgba(11, 159, 218, 0.0549019608);
+          box-shadow: 0 4px 6px #024661;
+          cursor: pointer;
+          transition: 0.3s;
+         
+        }
+
+        .card-overlay {
+          position: absolute;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100%;
+          background: rgba(0, 0, 0, 0.5);
+        }
+
+        .card-content {
+          position: relative;
+          padding: 2rem;
+          color: #fff;
+          height: 100%;
+          display: flex;
+          flex-direction: column;
+          justify-content: flex-end;
+
+          .card-header {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+          }
+
+          .card-description {
+            font-size: 1rem;
+            line-height: 1.6;
+          }
+        }
+
+        &.minor {
+          // background: url('../../assets/minor\ verticle.jpg') no-repeat center/cover;
+         
+        }
+
+        &.medium {
+          // background: url('../../assets/verticle_medium.jpg') no-repeat center/cover;
+        }
+
+        &.major {
+          // background: url('../../assets/majour_verticle.jpg') no-repeat center/cover;
+        }
+      }
+    }
+  }
+
+  .vehicle-modules {
+    padding: 4rem 2rem;
+    background-color: rgb(116 113 105);
+    text-align: center;
+    width: 100%;
+
+    @media (max-width: 459px) {
+
+      padding: 4rem 1rem;
+
+    }
+
+    .modules-title {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #12171de0;
+      margin-bottom: 3rem;
+    }
+
+    .modules-list {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      justify-content: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+
+      .module-item {
+
+    background-color: #0b0b0a;
+    border-radius: 0.5rem;
+    padding: 1.5rem;
+    text-align: left;
+    width: 100%;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+
+        &:hover {
+          transform: translateY(-5px);
+          // background-color: rgba(11, 159, 218, 0.0549019608);
+         box-shadow: 0 0 20px rgba(247, 198, 36, 0.589);
+          // cursor: pointer;
+          transition: 0.3s;
+        }
+
+        .module-title {
+          font-size: 1.25rem;
+          font-weight: 600;
+          color: #e7eaec;
+          margin-bottom: 1rem;
+        }
+
+        .module-description {
+          font-size: 0.875rem;
+          color: #64748b;
+          line-height: 1.6;
+        }
+      }
+    }
+  }
+}
+
+// Responsive Design
+@media (max-width: 1024px) {
+  .customization_banner {
+    padding: 60px;
+    height: 80vh;
+
+    .customization_content_div {
+      padding: 1.5rem;
+      padding-bottom: 80px;
+    }
+  }
+
+  .vehicles-container {
+    padding: 3rem 1.5rem;
+
+    .vehicles-title {
+      font-size: 2rem;
+    }
+
+    .vehicles-cards {
+      flex-direction: column;
+      align-items: center;
+
+      .vehicle-card {
+        width: 350px;
+        height: 350px;
+
+        .card-content {
+          padding: 1.5rem;
+
+          .card-header {
+            font-size: 1.25rem;
+          }
+
+          .card-description {
+            font-size: 0.875rem;
+          }
+        }
+      }
+    }
+  }
+
+  .vehicle-modules {
+    padding: 3rem 1.5rem;
+
+    .modules-title {
+      font-size: 2rem;
+    }
+
+    .modules-list {
+      .module-item {
+        width: 300px;
+
+        .module-title {
+          font-size: 1.125rem;
+        }
+
+        .module-description {
+          font-size: 0.875rem;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .customization_banner {
+    padding: 40px;
+    height: 70vh;
+
+    .customization_content_div {
+      padding: 1rem;
+      padding-bottom: 60px;
+    }
+  }
+
+  .vehicles-container {
+    padding: 2rem 1rem;
+
+    .vehicles-title {
+      font-size: 1.5rem;
+    }
+
+    .vehicles-cards {
+      .vehicle-card {
+        width: 100%;
+        max-width: 300px;
+        height: 300px;
+
+        .card-content {
+          padding: 1rem;
+
+          .card-header {
+            font-size: 1.125rem;
+          }
+
+          .card-description {
+            font-size: 0.75rem;
+          }
+        }
+      }
+    }
+  }
+
+  .vehicle-modules {
+    padding: 2rem 1rem;
+
+    .modules-title {
+      font-size: 1.5rem;
+    }
+
+    .modules-list {
+      .module-item {
+        width: 100%;
+        // max-width: 250px;
+
+        .module-title {
+          font-size: 1rem;
+        }
+
+        .module-description {
+          font-size: 0.75rem;
+        }
+      }
+    }
+  }
+}
+
+
+.customization::before {
+  content: '';
+  position: fixed; /* Fixes the overlay in place, matching the background */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  // background-color: rgba(238, 236, 248, 0.856); /* White overlay with 60% opacity */
+  z-index: 0; /* Places the overlay behind content but over the background image */
+}
+
+.customization > * {
+  position: relative; /* Ensures components are above the overlay */
+  z-index: 1; /* Places content above the overlay */
+  /* display: flex;
+  align-content: center;
+  justify-content: center;
+  flex-direction: column; */
+}
+
+
+.back-to-home-btn {
+  width: 100%;
+    height: 100px;
+    background-color: rgba(20, 20, 20, 0.986);
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+    margin-bottom: 50px;
+
+    &:hover {
+      background-color: rgba(44, 44, 44, 0.623);
+      transition: 0.3s;
+    }
+
+    // border-radius: 30px;
+    // margin: 30px;
+}
+
+
+
+.products-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 7rem 2rem;
+  border-radius: 12px;
+  background-color: $primary-bg;
+  color: $text-light;
+  
+    margin-bottom: 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.products-header {
+  margin-bottom: 2rem;
+  margin-left: 12rem;
+
+  p {
+    margin-bottom: 15px;
+  }
+}
+
+.products-subtitle {
+  display: flex;
+  align-items: center;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  color: $teal;
+
+  svg {
+    color: $teal;
+    margin-right: 8px;
+  }
+
+  span {
+  }
+}
+
+.products-title {
+  h2 {
+    font-size: 2rem;
+    line-height: 1.2;
+    font-weight: 400;
+  }
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+
+  @media (min-width: 1024px) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  @media (max-width: 768px) {
+    grid-template-columns: repeat(2, 1fr); // Two columns on tablets
+  }
+
+  @media (max-width: 480px) {
+    grid-template-columns: 1fr; // Single column on mobile
+    gap: 1rem;
+  }
+}
+
+.product-card {
+  position: relative;
+  background-color: #1f252c;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.product-image {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.product-category {
+  font-size: 0.875rem;
+  color: $text-light;
+  margin: 0.5rem 1rem;
+  background-color: rgba(255, 255, 255, 0.06);
+  border-radius: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 2.5px;
+}
+
+.product-title {
+  font-size: 1.125rem;
+  font-weight: 400;
+  margin: 0 1rem 1rem;
+}
+
+.product-arrow {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  font-size: 1.25rem;
+  color: $text-light;
+}
+
+/* Additional Responsive Adjustments */
+@media (max-width: 768px) {
+  .products-header {
+    margin-left: 2rem; // Reduce margin on tablets
+  }
+
+  .products-title h2 {
+    font-size: 1.75rem; // Slightly smaller title on tablets
+  }
+
+  .product-image {
+    height: 200px; // Reduce image height on tablets
+  }
+}
+
+@media (max-width: 480px) {
+  .products-container {
+    padding: 3rem 1rem; // Reduce padding on mobile
+  }
+
+  .products-header {
+    margin-left: 1rem; // Further reduce margin on mobile
+  }
+
+  .products-title h2 {
+    font-size: 1.5rem; // Smaller title on mobile
+  }
+
+  .product-image {
+    height: 150px; // Further reduce image height on mobile
+  }
+
+  .product-category {
+    font-size: 0.75rem; // Smaller category text on mobile
+  }
+
+  .product-title {
+    font-size: 1rem; // Smaller title text on mobile
+  }
+}
+
+
+
+
+
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(8, 15, 29, 0.82); // dark overlay
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 1rem;
+}
+
+.popup-content {
+  background-color: #00000061;
+  width: 100%;
+  max-width: 800px;
+  border-radius: 10px;
+  padding: 2rem;
+  position: relative;
+  box-shadow: 0 0 20px rgba(85, 85, 85, 0.582);
+  overflow-y: auto;
+  max-height: 90vh;
+  transform: translateX(100%);
+  opacity: 0;
+  transition: transform 0.4s ease, opacity 0.4s ease;
+
+   scrollbar-width: none;          /* Firefox */
+  -ms-overflow-style: none;       /* IE 10+ */
+  
+}
+
+.popup-content.slide-in {
+  transform: translateX(0);
+  opacity: 1;
+}
+
+.close-button {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  font-size: 28px;
+  color: #fff;
+  background: none;
+  border: none;
+  cursor: pointer;
+
+  &:hover {
+    color: #ffbf02;
+  }
+}
