@@ -105,7 +105,7 @@
 
 
 
-$primary-bg: #12171D;
+$primary-bg: #004d1399;
 $teal: #ffbf02;
 $text-light: #fbdca2;
 
@@ -114,7 +114,7 @@ $text-light: #fbdca2;
   margin: 50px !important;
   padding: 7rem 2rem;
   border-radius: 12px;
-  background-color: $primary-bg;
+  background-color: $primary-bg !important;
   color: $text-light;
   
     margin-bottom: 100px;
@@ -182,7 +182,8 @@ $text-light: #fbdca2;
 
 .product-card {
   position: relative;
-  background-color: #1F252C;
+  background-color: #0c5a1ffa !important;
+    // background-color: #dd08849f !important;
   border-radius: 0.5rem;
   overflow: hidden;
 }
@@ -197,7 +198,7 @@ $text-light: #fbdca2;
   font-size: 0.875rem;
   color: $text-light;
   margin: 0.5rem 1rem;
-  background-color: rgba(255, 255, 255, 0.06);
+  // background-color: rgba(255, 255, 255, 0.06);
   border-radius: 2px;
   display: flex;
   align-items: center;

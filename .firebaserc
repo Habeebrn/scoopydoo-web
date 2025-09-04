@@ -1,12 +1,13 @@
 {
   "projects": {
-    "default": "nektonsolutions-7e9d3"
+    "scoopyweb": "scoopydooweb",
+    "default": "scoopydooweb"
   },
   "targets": {
-    "nektonsolutions-7e9d3": {
+    "scoopydooweb": {
       "hosting": {
-        "nektonsolutions": [
-          "nektonsolutions-7e9d3"
+        "scoopyweb": [
+          "scoopydooweb"
         ]
       }
     }

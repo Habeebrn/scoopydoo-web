@@ -30,7 +30,7 @@ const ContactUs = () => {
   
 
       const response = await fetch(
-  "https://script.google.com/macros/s/AKfycbyKJZRZOBDy-aoip-Vx4dssD8d09y0oAOWIRijs41jFD22bENPU3aM6VIi5NRS78Jhg/exec",
+  "https://script.google.com/macros/s/AKfycbwvmK9sZohfH07ORGo09eidpD3OZpf3pN1RSCD2ZFAA3AggcTxgOqzqSntm4KAvKykd/exec",
   {
     method: "POST",
     headers: {

@@ -57,9 +57,7 @@ const handleLinkClick = (section) => {
       <div className="navbar-content">
 
         {/* Left Logo */}
-        <div className="startLogoImgWrap_1">
-          <img className="logo_company"  style={{ display: menuOpen ? "none" : "block" }} src={assets.nektonLOgo} alt="Logo" />
-        </div>
+      
 
         {/* Mobile Navigation */}
         {mobileMenu ? (
@@ -72,7 +70,7 @@ const handleLinkClick = (section) => {
               <div className="mobile-menu">
                 <div className='Close_div' data-aos="fade-right">
                    <div className="logo-partner">
-                    <img src={assets.starLogo} alt="Logo" className="logo" data-aos="fade-right" />
+                    <img src={assets.scoopyLogo} alt="Logo" className="logo" data-aos="fade-right" />
                   </div>
                   <IoClose onClick={openMenu} />
                 </div>
@@ -104,14 +102,14 @@ const handleLinkClick = (section) => {
                   Service
                 </Link>
 
-                <span
+                {/* <span
                   className={activeSection === "customization" ? "active" : ""}
                   style={{color:"#fff", display: "flex", justifyContent: "center"}}
                   data-aos="fade-right"
                   onClick={() => navigate('/customization')}
                 >
                   Customization
-                </span>
+                </span> */}
 
                 <Link
                   to="contactUs"
@@ -145,14 +143,14 @@ const handleLinkClick = (section) => {
             </Link>
             <span className="bar">|</span>
 
-            <span
+            {/* <span
               className={`nav-link ${activeSection === "customization" ? "active" : ""}`}
               onClick={() => navigate('/customization')}
               style={{ cursor: 'pointer' }}
             >
               Customization
-            </span>
-            <span className="bar">|</span>
+            </span> */}
+            {/* <span className="bar">|</span> */}
 
             <Link
               to="service"
@@ -173,13 +171,7 @@ const handleLinkClick = (section) => {
           </div>
         )}
 
-        {/* Right Logo */}
-        <div className="startLogoImgWrap_2" 
-        
-         >
 
-          <img className="logo_company"  src={assets.starLogo} alt="Star" />
-        </div>
 
       </div>
     </nav>

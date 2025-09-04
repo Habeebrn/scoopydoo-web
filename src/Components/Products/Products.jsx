@@ -1,10 +1,11 @@
 import React, { useEffect } from 'react';
 import './Products.scss';
 
-import img from "../../assets/images/client_img.webp";
-import single_user from "../../assets/images/sigle_user.webp";
-import multi_user from "../../assets/images/multi-user.webp";
-import enterprise_mode from "../../assets/images/enterprise-mode.webp";
+
+import sipUp from "../../assets/images/Pruducts/sipupScoopyDoo.jpg";
+import kulfie from "../../assets/images/Pruducts/kulfie.jpg";
+import cupCream from "../../assets/images/Pruducts/cupIceCream.jpg";
+
 
 import { SiReasonstudios } from 'react-icons/si';
 import AOS from 'aos';
@@ -23,20 +24,20 @@ const Products = () => {
     {
       category: 'Tally Prime - Single User',
       title: 'Streamlined Bookkeeping for Solo Entrepreneurs',
-      image: single_user,
+      image: sipUp,
       rate : "22,500+ 18% tax"
     },
     {
       category: 'Tally Prime - Multi-User',
       title: 'Enhance Collaboration with Effortless Multi-User Support',
-      image: multi_user,
+      image: kulfie,
       rate : "67,500+ 18%tax"
     },
     {
       category: 'TallyPrime Server',
       title: 'Robust Efficiency for Enterprise Management',
-      image: enterprise_mode,
-      rate : "67500+ 18% tax"
+      image: cupCream,
+      rate : "2,70000+ 18% tax"
       
     },
   ];

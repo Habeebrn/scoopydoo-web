@@ -175,6 +175,7 @@ import Download from '../Download/Download';
 import Services from '../Services/Services';
 import ContactUs from '../LetsConnect/LetsConnect';
 import Footer from '../Footer/Footer';
+import BestCourses from '../Our products/BestCourses';
 
 const Homepage = () => {
   return (
@@ -205,13 +206,12 @@ const Homepage = () => {
           <About_us />
         </Element>
 
+        
         <Element name="products">
-          <Products />
+          <BestCourses />
         </Element>
 
-        <Element name="download">
-          <Download />
-        </Element>
+
 
         <Element name="service">
           <Services />

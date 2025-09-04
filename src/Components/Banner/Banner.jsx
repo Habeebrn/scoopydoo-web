@@ -1,7 +1,7 @@
 import React, { useEffect } from "react";
 // import { scroller } from "react-scroll";
 import UseheroBreakPoint from "./BreakPoint";
-import Shedule from "../Schedule/Schedule";
+// import Shedule from "../Schedule/Schedule";
 import "./Banner.css";
 
 import { TbPhoneCall } from "react-icons/tb";
@@ -38,9 +38,9 @@ const Banner = () => {
           <img src={assets.starLogo} alt="" />
         </div> */}
 
-        <div className="startLogoImgWrap_">
+        {/* <div className="startLogoImgWrap_">
           <img  src={assets.primeLogo} alt="" />
-        </div>
+        </div> */}
 
         {/* <div className="startLogoImgWrap">
           <img src={assets.nektonLOgo} alt="" />
@@ -49,31 +49,30 @@ const Banner = () => {
         </div>
 
         <div className="logo_text">
+
           <h3>
-            Tally Certified Partner!
+            <img src={assets.scoopyLogo} alt="" />
              {/* YOUR TALLY SOLUTION PARTNER ! */}
              </h3>
         </div>
-        <h2>Certified. Authorized. Reliable.</h2>
+        <h2>Scoop. Smile. Repeat.</h2>
         
 
         {isMobile ? (
           <p>
-            Innovative solutions to elevate your brand, drive growth, and
-            transform your digital presence.
+            Delicious scoops to spread joy, spark smiles, and make every moment sweeter
           </p>
         ) : (
           <p>
-            Empowering businesses with certified Tally solutions to streamline operations, enhance efficiency, and drive sustainable growth in the digital era.
-          </p>
+Serving happiness with every scoop! From creamy classics to fruity delights, our ice creams bring joy to families, parties, and every sweet moment          </p>
         )}
         <div className="herBtnContainer">
           {/* <div className="getInBtn">
            <TbPhoneCall /> 
             Call Us now
           </div> */}
-          <a href="tel:8111968082" className="getInBtn">
-  Call Us now
+          <a href="tel:9947221882" className="getInBtn">
+  Call Us Now
 </a>
 {/* 
           <div className="larnMoreBtn">

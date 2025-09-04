@@ -46,7 +46,7 @@ body {
     left: 0;
     width: 100%;
     height: 100vh; /* Use 100vh for viewport height */
-    background-image: url('/baground_black.jpg'); /* Corrected public path */
+    background-image: url('/public/baround_main.png'); 
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -74,11 +74,11 @@ body > * {
 
 
 :root {
-    --primary: orange;
+    --primary: rgb(247, 5, 186);
     --semi_primary: #01461f;
     --dark_grey: #646464;
     --header_black: #1d1d1d;
-    --primary_font: #fff;
+    --primary_font: rgba(110, 3, 62, 0.9333333333);
     --secondary_font: rgba(255, 255, 255, 0.6784313725);
     --Main_text: 58px;
 

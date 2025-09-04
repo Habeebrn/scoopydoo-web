@@ -17,7 +17,7 @@ const About_us = () => {
     <div className='aboutUs'>
 
       <div className="aboutUs_sec_1">
-        <h3>About Us</h3>
+        <h3>We Are</h3>
       </div>
 
       <div className="aboutUs_sec_2">
